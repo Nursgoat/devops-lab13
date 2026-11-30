@@ -1,0 +1,3 @@
+# Үлгі параметрлері: жүйедегі sshd_config файлын өңдегенде қолданыңыз
+PermitRootLogin no
+Port 2222
